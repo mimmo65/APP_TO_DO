@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>Todo App</h1>
+      <p>Gestisci i tuoi task e salva tutto nel browser.</p>
+    </header>
+
+    <section class="todo-panel">
+      <form id="todo-form" class="todo-form">
+        <label for="todo-input" class="sr-only">Aggiungi un task</label>
+        <input id="todo-input" type="text" placeholder="Aggiungi un nuovo task" autocomplete="off" />
+        <button type="submit">Aggiungi</button>
+      </form>
+
+      <div class="todo-filters" role="tablist" aria-label="Filtri task">
+        <button type="button" class="filter-button active" data-filter="all">Tutte</button>
+        <button type="button" class="filter-button" data-filter="active">Attive</button>
+        <button type="button" class="filter-button" data-filter="completed">Completate</button>
+      </div>
+
+      <div id="todo-counter" class="todo-counter" aria-live="polite"></div>
+
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
